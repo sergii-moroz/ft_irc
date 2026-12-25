@@ -90,7 +90,24 @@ To stop the server, press `Ctrl+C`.
 
 ## Connect to the server
 
-You can connect with an IRC client, or use `telnet` for a simple interactive test:
+You can connect with an IRC client such as Irssi or use `telnet` for a simple interactive test.
+
+On Ubuntu or Debian with WSL, install Irssi with:
+
+```bash
+sudo apt-get install irssi
+```
+
+Start Irssi and connect to the server:
+
+```text
+irssi
+/connect localhost 4242 password
+```
+
+The password in this example must match the password passed to `ircserv`.
+
+For a minimal terminal-only test with `telnet`:
 
 ```bash
 telnet localhost 12345
